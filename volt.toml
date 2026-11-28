@@ -1,0 +1,15 @@
+name = "lapce-jinja"
+version = "0.0.3"
+author = "Hell of the Devil"
+display-name = "Jinja LSP"
+description = "Jinja LSP for Lapce: powered by [jinja-lsp](https://github.com/uros-5/jinja-lsp)"
+wasm = "lapce-jinja.wasm"
+icon = "lapce-jinja.png"
+repository = "https://github.com/hell-of-the-devil/jinja-lsp"
+
+[activation]
+language = ["jinja2"]
+
+[config."serverPath"]
+default = ""
+description = "Path to jinja-lsp executable. When empty, it points to the bundled binary."

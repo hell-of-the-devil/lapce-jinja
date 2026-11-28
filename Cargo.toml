@@ -1,0 +1,12 @@
+[package]
+name = "lapce-jinja"
+version = "0.0.3"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0"
+serde_json = "1.0"
+serde = { version = "1.0", features = ["derive"] }
+lapce-plugin = "0.1.2"
+lsp-types = { version = "=0.95.1" }
+lapce-wasi-experimental-http = "=0.10.0"
