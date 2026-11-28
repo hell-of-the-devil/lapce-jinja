@@ -2,10 +2,10 @@ name = "lapce-jinja"
 version = "0.0.3"
 author = "Hell of the Devil"
 display-name = "Jinja LSP"
-description = "Jinja LSP for Lapce: powered by [jinja-lsp](https://github.com/uros-5/jinja-lsp)"
+description = "Jinja LSP for Lapce: powered by: https://github.com/uros-5/jinja-lsp"
 wasm = "lapce-jinja.wasm"
 icon = "lapce-jinja.png"
-repository = "https://github.com/hell-of-the-devil/jinja-lsp"
+repository = "https://github.com/hell-of-the-devil/lapce-jinja"
 
 [activation]
 language = ["jinja2"]
